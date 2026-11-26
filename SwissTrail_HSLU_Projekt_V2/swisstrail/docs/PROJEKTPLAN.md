@@ -31,7 +31,7 @@ Die Projektphasen der Aufgabenstellung wurden als Arbeitsabschnitte übernommen:
 | FastAPI / Geschäftslogik | Marlon | |
 | SQLite / swisstopo-Import | Kevin | |
 | Tests / Security | Vincent & Kevin | |
-| Dokumentation / Demo | Enzkar & Marlon | |
+| Dokumentation / Demo | Ensar & Marlon | |
 
 **Projektteam:** Vincent, Marlon, Enzkar und Kevin. 
 
