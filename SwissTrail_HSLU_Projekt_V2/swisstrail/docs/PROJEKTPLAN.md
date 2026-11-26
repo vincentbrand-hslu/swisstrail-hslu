@@ -27,7 +27,7 @@ Die Projektphasen der Aufgabenstellung wurden als Arbeitsabschnitte übernommen:
 | Aufgabenbereich | Zuständige Person(en) | Individueller Beitrag / Nachweis |
 |---|---|---|
 | Projektleitung / Kundenanforderungen | Vincent | |
-| Frontend / UI | Enzkar | |
+| Frontend / UI | Ensar | |
 | FastAPI / Geschäftslogik | Marlon | |
 | SQLite / swisstopo-Import | Kevin | |
 | Tests / Security | Vincent & Kevin | |
